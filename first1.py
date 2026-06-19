@@ -1,0 +1,5 @@
+print("===Welcome to Coffee Shop===")
+print("1.Espresso  $3)
+print("2.Latte     $4)
+print("Cappuccino  $5)
+print("=============================")

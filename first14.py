@@ -1,0 +1,7 @@
+name : input("Enter Name : ")
+age  : input("Enter Age  : ")
+phone: input("Enter phone: ")
+print("--- Biodata ---")
+print("Name : ",name)
+print("Age  : ",age)
+print("Phone: ",phone)
